@@ -37,7 +37,10 @@ header{background:var(--fond);border-bottom:1px solid var(--gris);position:stick
 .menu > li > button::after{content:"";display:inline-block;margin-left:7px;border:5px solid transparent;border-top-color:var(--accent);transform:translateY(3px)}
 .menu > li:hover > a,.menu > li:hover > button{color:var(--accent-fonce)}
 .sous{position:absolute;top:100%;left:0;min-width:240px;background:var(--blanc);border-top:3px solid var(--accent);box-shadow:0 12px 30px rgba(20,35,74,.14);list-style:none;padding:8px 0;display:none}
-.menu > li:hover .sous,.menu > li:focus-within .sous{display:block}
+.menu > li.deplie .sous{display:block}
+.menu > li.deplie > button{color:var(--accent-fonce)}
+.menu > li.deplie > button::after{transform:translateY(-2px) rotate(180deg)}
+.menu > li > button::after{transition:transform .2s}
 .sous a{display:block;padding:9px 18px;text-decoration:none;font-size:.96rem}
 .sous a:hover{background:var(--fond);color:var(--accent-fonce)}
 .menu .actif > button{box-shadow:inset 0 -3px 0 var(--accent)}
